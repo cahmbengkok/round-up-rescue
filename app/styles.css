@@ -1,0 +1,12 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { max-width: 960px; margin: 0 auto; padding: 1rem; line-height: 1.5; }
+.sandbox { background: #fff3cd; color: #664d03; padding: .5rem .75rem; border-radius: .5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; }
+.card { border: 1px solid #8886; border-radius: .75rem; padding: .9rem; }
+.card h3 { margin: .2rem 0; }
+.risk { font-weight: 700; }
+.bar { height: .6rem; background: #8883; border-radius: 1rem; overflow: hidden; }
+.bar > div { height: 100%; background: #2e7d32; transition: width .4s; }
+label { display: block; margin: .5rem 0; }
+input, select, button { font: inherit; padding: .4rem .6rem; border-radius: .4rem; }
+button { cursor: pointer; }

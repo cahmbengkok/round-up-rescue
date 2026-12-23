@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Round-Up Rescue — spare change for long-stay pets</title>
+<link rel="stylesheet" href="app/styles.css">
+</head>
+<body>
+<header>
+  <h1>🐾 Round-Up Rescue</h1>
+  <p>Animals predicted to wait <strong>31+ days</strong> for adoption get funded
+     by rounding up everyday counter transactions. The model runs entirely in
+     your browser — no server, no paid API.</p>
+  <p class="sandbox">⚠️ Sandbox demo: payments are simulated, no real money moves.
+     <span id="provenance"></span></p>
+</header>
+
+<section id="simulator">
+  <h2>Try a round-up</h2>
+  <label>Transaction amount (RM)
+    <input id="amount" type="number" min="0" step="0.10" value="17.40">
+  </label>
+  <label>Round up to nearest
+    <select id="step">
+      <option value="1">RM 1</option>
+      <option value="5" selected>RM 5</option>
+      <option value="10">RM 10</option>
+    </select>
+  </label>
+  <p id="result" aria-live="polite"></p>
+  <button id="donate">Donate the round-up (simulated)</button>
+  <p id="pool"></p>
+</section>
+
+<section>
+  <h2>Highest long-stay risk right now</h2>
+  <div id="pets" class="grid"></div>
+</section>
+
+<section id="impact">
+  <h2>What 1,000 users could fund</h2>
+  <p id="projection"></p>
+  <p>Hosting + inference cost for this static page: <strong>≈ RM 0</strong>
+     (static hosting free tier, model &lt; 5 KB, inference on-device).</p>
+</section>
+
+<footer><p>PetFinder.my AI Fur Good concept demo. Risk = model estimate of
+waiting 31+ days; it ranks need, it does not judge an animal's worth.</p></footer>
+
+<script src="app/data.js"></script>
+<script src="app/roundup.js"></script>
+<script src="app/app.js"></script>
+</body>
+</html>
